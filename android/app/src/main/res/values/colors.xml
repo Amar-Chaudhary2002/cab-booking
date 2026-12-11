@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches the Flutter splash so the native launch screen blends in. -->
+    <color name="launch_background">#FF5B3DF5</color>
+</resources>

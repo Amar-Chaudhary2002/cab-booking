@@ -1,0 +1,58 @@
+name: ryvo_passenger
+description: "Ryvo passenger ride-booking app"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.11.1
+
+  # State management
+  flutter_bloc: ^9.1.2
+  equatable: ^3.0.0
+
+  # Networking
+  dio: ^5.11.1
+  json_annotation: ^4.12.0
+
+  # DI and navigation
+  get_it: ^9.3.0
+  go_router: ^18.1.5
+
+  # Storage
+  shared_preferences: ^2.5.6
+  flutter_secure_storage: ^11.2.0
+
+  # Maps and location
+  google_maps_flutter: ^2.20.1
+  geolocator: ^14.1.2
+
+  # UI and formatting
+  cached_network_image: ^4.1.1
+  flutter_svg: ^2.5.1
+  lottie: ^3.8.2
+  intl: ^0.20.3
+  file_picker: ^13.6.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # Code generation
+  build_runner: ^2.17.1
+  json_serializable: ^6.15.2
+
+  # Testing
+  bloc_test: ^10.0.1
+  mocktail: ^1.0.5
+  fake_async: ^1.3.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/illustrations/
